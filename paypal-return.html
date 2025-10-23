@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pago Completado - PayPal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <img src="https://cdn-icons-png.flaticon.com/512/7518/7518748.png" alt="Pago exitoso" />
+    <h1>¡Pago Completado!</h1>
+    <p>Tu pago con PayPal se procesó correctamente.</p>
+    <a href="com.rol.paypal://paypalpay?status=success">Volver a la app</a>
+  </div>
+
+  <script>
+    const deepLink = "com.rol.paypal://paypalpay?status=success";
+    window.location.href = deepLink;
+
+    setTimeout(() => {
+      document.querySelector("a").style.display = "inline-block";
+    }, 3000);
+  </script>
+</body>
+</html>

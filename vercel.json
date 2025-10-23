@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/paypal-return", "destination": "/paypal-return.html" },
+    { "source": "/paypal-cancel", "destination": "/paypal-cancel.html" }
+  ]
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pago Cancelado - PayPal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <img src="https://cdn-icons-png.flaticon.com/512/463/463612.png" alt="Pago cancelado" />
+    <h1>Pago Cancelado</h1>
+    <p>Has cancelado el pago con PayPal. No se ha realizado ningún cargo.</p>
+    <a href="com.rol.paypal://paypalpay?status=cancel">Volver a la app</a>
+  </div>
+
+  <script>
+    const deepLink = "com.rol.paypal://paypalpay?status=cancel";
+    window.location.href = deepLink;
+
+    setTimeout(() => {
+      document.querySelector("a").style.display = "inline-block";
+    }, 3000);
+  </script>
+</body>
+</html>
